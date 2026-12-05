@@ -1,0 +1,45 @@
+{
+  "as_of_date": "2026-12-01",
+  "universe_size": 1500,
+  "n_historical_trades": 19638,
+  "cqr_q_hat": 1.9132,
+  "backtest_metrics": {
+    "n_samples": 2195,
+    "target_coverage": 0.9,
+    "picp": 0.8729,
+    "mpiw_price": 2.8878,
+    "mpiw_spread_bps": 59.3173,
+    "winkler_score": 4.4506,
+    "point_mae_price": 0.3548,
+    "point_rmse_price": 0.5973,
+    "point_mae_spread_bps": 7.2304,
+    "coverage_by_liquidity_bucket": {
+      "liquid_le_7d": {
+        "count": 1602,
+        "picp": 0.8839,
+        "mpiw_price": 2.881,
+        "mpiw_spread_bps": 58.7415
+      },
+      "moderate_8_to_60d": {
+        "count": 593,
+        "picp": 0.8432,
+        "mpiw_price": 2.906,
+        "mpiw_spread_bps": 60.873
+      },
+      "illiquid_gt_60d": {
+        "count": 0,
+        "picp": 0.0,
+        "mpiw_price": 0.0,
+        "mpiw_spread_bps": 0.0
+      }
+    }
+  },
+  "illiquidity_scaling_audit": {
+    "liquid_mean_spread_width_bps": 55.0727,
+    "illiquid_mean_spread_width_bps": 74.0335,
+    "width_ratio_illiquid_to_liquid": 1.3443
+  },
+  "invariants_passed": true,
+  "total_runtime_seconds": 64.182,
+  "inference_latency_ms_per_bond": 15.26
+}
