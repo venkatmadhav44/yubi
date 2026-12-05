@@ -6,11 +6,11 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 
 WORKDIR /app
 
-COPY pyproject.toml ./
+COPY pyproject.toml README.md ./
 COPY src/ ./src/
 COPY data/ ./data/
 COPY tests/ ./tests/
 
 RUN pip install --no-cache-dir .
 
-CMD ["sh", "-c", "python data/generate_sample.py --output-dir data/sample --seed 42 && pytest -v"]
+CMD ["sh", "-c", "python data/generate_sample.py --output-dir data/sample --seed 42 && python -m src.pipeline --data-dir data/sample --output-dir outputs"]
