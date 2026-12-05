@@ -69,6 +69,7 @@ python -m src.pipeline \
 ### Output Artifacts
 - `outputs/valuations.csv`: Validated `ValuationOutput` records (`bond_id`, `as_of_date`, `predicted_spread_bps`, `spread_lower_bps`, `spread_upper_bps`, `predicted_clean_price`, `price_lower`, `price_upper`, `confidence_level`, `days_since_last_trade`).
 - `outputs/metrics_report.json`: Hold-out backtest `picp`, `mpiw_price`, `mpiw_spread_bps`, `winkler_score`, `point_mae_price`, `point_rmse_price`, `point_mae_spread_bps`, liquidity-bucketed coverage, invariant audit status, and per-bond latency.
+- `outputs/dashboard.html`: Self-contained, 100% offline interactive HTML Quantitative Risk & Calibration Dashboard (inline SVG charts + vanilla-JS bond explorer).
 
 ## Repository Map
 

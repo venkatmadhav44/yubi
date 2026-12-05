@@ -40,6 +40,6 @@
     "width_ratio_illiquid_to_liquid": 1.3443
   },
   "invariants_passed": true,
-  "total_runtime_seconds": 64.182,
-  "inference_latency_ms_per_bond": 15.26
+  "total_runtime_seconds": 72.363,
+  "inference_latency_ms_per_bond": 16.025
 }

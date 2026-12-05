@@ -22,6 +22,7 @@ from src.curve_engine import (
     price_from_z_spread,
     year_fraction,
 )
+from src.dashboard import generate_dashboard_html
 from src.features import RATING_TO_NUMERIC, SECTORS, _matrix_price_neighbors, build_feature_matrix
 from src.invariants import (
     compute_calibration_metrics,
@@ -425,6 +426,15 @@ def main(
     }
     (output_dir / "metrics_report.json").write_text(
         json.dumps(report, indent=2), encoding="utf-8"
+    )
+    yc_df = pd.DataFrame([p.model_dump() for p in yc_points])
+    bonds_meta_df = pd.DataFrame([b.model_dump() for b in bonds])
+    generate_dashboard_html(
+        valuations_df=val_df,
+        metrics_report=report,
+        yield_curve_df=yc_df,
+        output_path=output_dir / "dashboard.html",
+        bonds_df=bonds_meta_df,
     )
 
     typer.echo("=" * 64)
