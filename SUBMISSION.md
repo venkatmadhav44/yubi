@@ -1,8 +1,9 @@
 Submission Header: Problem 2 - Illiquid Asset Valuation & Uncertainty Calibration
-Candidate Name: [FILL IN FULL NAME]
-Institution & Roll Identifier: [FILL IN COLLEGE | ROLL NUMBER]
-GitHub Repository Link: [FILL IN GITHUB URL]
-Target Commit Hash: [FILL IN FINAL COMMIT SHA BEFORE 5:00 PM IST]
+Candidate Name: Kommireddi Venkat Madhav
+Institution :   Vellore Instute Of Technology 
+Roll Identifier:23BCE1185
+GitHub Repository Link: [\[FILL IN GITHUB URL\]](https://github.com/venkatmadhav44/yubi)
+
 
 ## 1. Problem Definition
 Corporate bond markets are illiquid: ~65% of issues trade fewer than three times in six months. Predicting clean prices directly fails because prices are non-stationary under yield-curve shifts and pull-to-par convergence. We instead predict credit **Z-spreads** (bps) with calibrated uncertainty bounds and map them deterministically to clean prices via discounted cash-flow (DCF) math.
